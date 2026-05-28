@@ -1,0 +1,8 @@
+{
+  "name": "Remix: बाबा श्याम सेवा समिति",
+  "description": "हारे के सहारे बाबा श्याम हमारे सेवा समिति - लाइव दर्शन, दान, भजन, सदस्य पंजीकरण और आईडी कार्ड डाउनलोड।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
